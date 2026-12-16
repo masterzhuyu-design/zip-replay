@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zip-replay"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Build a reproducible ZIP from an explicit file list and verify a release against a clean source tree."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.scripts]
+zipreplay = "zipreplay:main"
+
+[tool.setuptools]
+py-modules = ["zipreplay"]

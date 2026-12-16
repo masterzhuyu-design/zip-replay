@@ -1,0 +1,13 @@
+[
+  ".gitattributes",
+  ".gitignore",
+  "LICENSE",
+  "README.md",
+  "examples/input/README.md",
+  "examples/input/data/样本.csv",
+  "examples/list.json",
+  "pyproject.toml",
+  "release.json",
+  "test_zipreplay.py",
+  "zipreplay.py"
+]
